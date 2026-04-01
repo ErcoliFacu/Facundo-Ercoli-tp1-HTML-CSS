@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+}
+.topbar {
+    background: #0a0a0a;
+    color: #bfbfbf;
+    font-size: 11px;
+    padding: 6px 30px;
+    display: flex;
+    justify-content: flex-end;
+}
+.topbar-right {
+    display: flex;
+    gap: 18px;
+}
+.main-header {
+    background: black;
+    padding: 12px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    height: 34px;
+}
+.icons {
+    display: flex;
+    gap: 15px;
+    color: white;
+    font-size: 16px;
+}
+.navbar {
+    background: black;
+    color: #dcdcdc;
+    padding: 12px 30px;
+    display: flex;
+    gap: 22px;
+    font-size: 12px;
+    border-top: 1px solid #222;
+}
+.navbar span {
+    cursor: pointer;
+}
+.navbar .active {
+    color: white;
+    border-bottom: 2px solid white;
+    padding-bottom: 3px;
+}
+.container {
+    padding: 30px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 25px;
+}
+.card {
+    border-radius: 4px;
+    overflow: hidden;
+    background: white;
+}
+.card-top {
+    padding: 18px;
+    font-size: 16px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.flag {
+    width: 22px;
+    height: 15px;
+    object-fit: cover;
+    border: 1px solid #ccc;
+}
+.card-bottom {
+    background: #f7f7f7;
+    padding: 14px;
+    font-size: 12px;
+    color: #666;
+}
+.alemania { background: #202020; color: white; }
+.arabia { background: #2aa84a; color: white; }
+.argelia { background: #1f9f6a; color: white; }
+.argentina { background: #bcd3e6; }
+.australia { background: #f1c40f; }
+.austria { background: #e53935; color: white; }
+.brasil { background: #f1c40f; }
+.belgica { background: #8c0022; color: white; }
